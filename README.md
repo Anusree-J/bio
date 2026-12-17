@@ -19,15 +19,15 @@ In our view, these manuscripts are best understood as open, falsifiable research
 - The **[`preprints/`](preprints/)** directory contains individual manuscripts (Markdown and PDF), plain-English summaries, and BibTeX citation blocks.
 - Release updates and corrections are tracked in **[`history.md`](history.md)**.
 
-### Active manuscripts at a glance
+### Findings at a glance
 
-| ID | Area | Manuscript | Zenodo / Archive |
+| ID | Area | Finding | Summary |
 |---|---|---|---|
-| `001` | Rare Disease (ASO) | [Characterization of an endogenous intron-2 alternative 5' splice donor in *SPEN* and computational design of a steric-blocking ASO](preprints/001_spen_radio_tartaglia/) | [`10.5281/zenodo.25334298`](https://doi.org/10.5281/zenodo.25334298) |
-| `002` | Rare Disease (ASO) | [Computational design of an exon 11–12 junction-spanning antisense gapmer targeting *GLUD1* `c.1493C>T`](preprints/002_glud1_hiha_epilepsy/) | [`10.5281/zenodo.25336279`](https://doi.org/10.5281/zenodo.25336279) |
-| `003` | Rare Disease (ASO) | [Natural Poison Exon Atlas & Mouse-Identical TANGO ASO in *NBEA* Epilepsy](preprints/003_nbea_poison_exon_atlas/) | [`10.5281/zenodo.25233775`](https://doi.org/10.5281/zenodo.25233775) |
-| `004` | Oncology / Signaling | [Pan-Cancer Benchmarking of AlphaFold Kinome (1,073 CPTAC Tumors) & `AKT2 → PARD3 Ser1178`](preprints/004_pancancer_kinome_pard3/) | [`10.5281/zenodo.25301351`](https://doi.org/10.5281/zenodo.25301351) |
-| `005` | Oncology / Isoforms | [Isoform-Selective Pharmacological Induction of `CLDN18.2` in Pancreatic & Gastric Cancer](preprints/005_cldn18_isoform_sensitization/) | [`10.5281/zenodo.24771650`](https://doi.org/10.5281/zenodo.24771650) |
+| `001` | Rare Disease (ASO) | [**Endogenous *SPEN* intron-2 alternative donor & `SPEN-A5-0`**](preprints/001_spen_radio_tartaglia/preprint.pdf) | Across `345/345` GTEx human brains, `46.3%` of *SPEN* exon `2→3` splicing is diverted into an ultraconserved NMD-targeted donor; designed a `0/0` off-target steric-blocking ASO for Radio–Tartaglia syndrome. |
+| `002` | Rare Disease (ASO) | [**Exon 11–12 junction gapmer `GLUD1-G10` for *GLUD1* `c.1493C>T`**](preprints/002_glud1_hiha_epilepsy/preprint.pdf) | Canonical exon `11→12` splicing is `99.98%` preserved in brain despite `c.1493C>T` at `-2`, enabling a junction-spanning `RNase H1` gapmer with `0/0/0` genomic hits that spares WT *GLUD1* and *GLUD2*. |
+| `003` | Rare Disease (ASO) | [**Natural poison exon atlas & *NBEA* TANGO ASO**](preprints/003_nbea_poison_exon_atlas/preprint.pdf) | Screened `319` haploinsufficient diseases against `7,041` natural poison exons and designed a `0/0/0` off-target, `20/20` mouse-identical ASO (`NBEA_ACC_SHIFTM4`) for *NBEA* pediatric epilepsy. |
+| `004` | Oncology / Signaling | [**Pan-cancer AlphaFold Kinome benchmark & `AKT2 → PARD3 Ser1178`**](preprints/004_pancancer_kinome_pard3/preprint.pdf) | Benchmarked `57,699` AlphaFold Kinome 3D predictions across `1,073` CPTAC human tumors, showing physical PPI scaffolding boosts accuracy and identifying an acute `MK-2206`-sensitive `PARD3 S1178` polarity/EMT switch. |
+| `005` | Oncology / Isoforms | [**Isoform-selective `CLDN18.2` sensitization in PDAC & gastric cancer**](preprints/005_cldn18_isoform_sensitization/preprint.pdf) | Integrated AlphaGenome, CellGemma, Tahoe-100M, TCGA, and CPTAC to identify lung-sparing pharmacological strategies that selectively upregulate `CLDN18.2` over `CLDN18.1`. |
 
 ---
 
