@@ -1,0 +1,18 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Anusree Jayakrishnan
+
+This repository and its computational manuscripts are made available under the
+Creative Commons Attribution-NonCommercial 4.0 International License
+(https://creativecommons.org/licenses/by-nc/4.0/) to respect upstream
+non-commercial research-use terms of AlphaGenome (https://alphagenome.google/terms),
+GENCODE (https://www.ebi.ac.uk/about/terms-of-use), and AlphaFold Kinome
+(CC BY-NC 4.0).
+
+Individual Zenodo releases carry their own stated licenses (for example,
+003_nbea_poison_exon_atlas is published under CC BY 4.0 at
+https://doi.org/10.5281/zenodo.25233775).
+
+DISCLAIMER: All therapeutic designs and computational analyses in this repository
+are pre-wet-lab research hypotheses for non-commercial scientific investigation
+only. Nothing in this repository constitutes medical, clinical, or dosing advice.
